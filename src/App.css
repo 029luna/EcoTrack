@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background-color: #f1f7f0; margin: 0; color: #263b2b; }
+header { background-color: #286b43; padding: 15px; color: white; }
+nav { display: flex; align-items: center; justify-content: center; gap: 30px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 800px; margin: 30px auto; padding: 25px; background-color: white; border-radius: 10px; }
+h1 { color: #286b43; }
+input { margin-right: 10px; accent-color: #286b43; cursor: pointer; }
+.habito { background-color: #edf5ed; padding: 15px; border-radius: 5px; }
+.habito label { cursor: pointer; display: block; }
+button, .boton { background-color: #286b43; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-block; margin-right: 10px; font-size: 15px; }
+button:hover, .boton:hover { background-color: #1d5031; }
+progress { width: 100%; height: 20px; accent-color: #286b43; }
+.mensaje { color: green; font-weight: bold; }
+.consejo { background-color: #edf5ed; padding: 15px; margin-top: 20px; border-radius: 5px; }
+@media (max-width: 850px) { main { margin: 20px 12px; } }
+@media (max-width: 480px) { nav { gap: 15px; } main { padding: 15px; } }

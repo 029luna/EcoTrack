@@ -1,0 +1,9 @@
+.paginaRacha { text-align: center; }
+.tarjetaRacha { background-color: #edf5ed; padding: 25px; border-radius: 10px; margin-bottom: 30px; }
+.fuego { font-size: 70px; }
+.tarjetaRacha h2 { font-size: 40px; color: #286b43; margin: 10px; }
+.semana { display: flex; justify-content: center; gap: 10px; margin: 20px 0; }
+.dia { text-align: center; flex: 1; max-width: 65px; min-width: 0; }
+.diaCompleto, .diaPendiente { width: 42px; max-width: 100%; aspect-ratio: 1; display: grid; place-items: center; margin: auto; border-radius: 50%; }
+.diaCompleto { background-color: #286b43; color: white; }
+.diaPendiente { background-color: #e0e0e0; color: gray; }
